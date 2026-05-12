@@ -362,7 +362,7 @@ public class BytecodeViewPanelUpdater implements Runnable
                     methodsList.addItem(line);
 
                 methodsList.setRenderer(new MethodsRenderer(this));
-                methodsList.addActionListener(e ->
+                methodsList.addActionListener(_ ->
                 {
                     int line = (int) Objects.requireNonNull(methodsList.getSelectedItem());
 
@@ -727,7 +727,7 @@ public class BytecodeViewPanelUpdater implements Runnable
                         highlighterEx.addMarkedOccurrenceHighlight(startOffset, endOffset, new SmartHighlightPainter());
                     }
                 }
-                catch (Exception ignored)
+                catch (Exception _)
                 {
                 }
             }
